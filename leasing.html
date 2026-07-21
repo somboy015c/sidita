@@ -63,6 +63,12 @@
   .btn-ghost:hover{border-color:var(--green-700);color:var(--green-700);}
   .btn-block{width:100%;}
 
+  @media (max-width: 720px) {
+        .book-btn {
+            display: none;
+        }
+    }
+
   /* ---------- NAV ---------- */
   header{
     position:fixed;top:0;left:0;right:0;z-index:100;
@@ -362,7 +368,7 @@
       <li><a href="index.html#contact">Contact</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="index.html#contact" class="btn btn-gold">Book a Car</a>
+      <a href="index.html#contact" class="btn btn-gold book-btn">Book a Car</a>
       <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </nav>
